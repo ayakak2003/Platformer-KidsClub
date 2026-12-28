@@ -6836,12 +6836,20 @@ PrefabInstance:
       value: Snake
       objectReference: {fileID: 0}
     - target: {fileID: 5903595486362089720, guid: 2f170e6210d908c48be238095fb0df98, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.5237
+      objectReference: {fileID: 0}
+    - target: {fileID: 5903595486362089720, guid: 2f170e6210d908c48be238095fb0df98, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.6107
+      objectReference: {fileID: 0}
+    - target: {fileID: 5903595486362089720, guid: 2f170e6210d908c48be238095fb0df98, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 23.72
+      value: 23.4922
       objectReference: {fileID: 0}
     - target: {fileID: 5903595486362089720, guid: 2f170e6210d908c48be238095fb0df98, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.3
+      value: -3.1657
       objectReference: {fileID: 0}
     - target: {fileID: 5903595486362089720, guid: 2f170e6210d908c48be238095fb0df98, type: 3}
       propertyPath: m_LocalPosition.z
